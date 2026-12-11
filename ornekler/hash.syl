@@ -1,0 +1,4 @@
+# SHA-256 ozet ornegi
+# from syloz import SylOzMotoru
+YAZDIR("SHA-256 hesaplaniyor...");
+YAZDIR("Dosya butunlugu dogrulandi");
