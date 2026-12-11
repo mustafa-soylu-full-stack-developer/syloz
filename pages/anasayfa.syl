@@ -1,0 +1,47 @@
+SITE_ADI SylOz — Kriptografik Özet
+TEMA oz
+ICON 🔍
+DILLER tr, en
+REPO_URL https://github.com/mustafa-soylu-full-stack-developer/syloz
+
+NAV_ITEM Demo | #demo
+NAV_ITEM Algoritmalar | #algo
+NAV_ITEM Python API | #python
+
+BOLUM_BASI hero
+BASLIK SHA-256, SHA-512, BLAKE2b Özet Motoru
+
+LANG_BASLA tr
+METIN Dosya ve veri bütünlüğü doğrulama. HMAC-SHA256 ile mesaj imzalama. 5 hash algoritması. Sıfır harici bağımlılık.
+LANG_BITIS
+
+LANG_BASLA en
+METIN File and data integrity verification. HMAC-SHA256 message signing. 5 hash algorithms. Zero external dependencies.
+LANG_BITIS
+
+STAT_GRID_BASI
+STAT 5 | Hash Algoritması
+STAT 64KB | Blok Boyutu
+STAT HMAC | İmza Tipi
+STAT 0 | Bağımlılık
+STAT_GRID_SONU
+
+DUGME 🔍 Hash Demo | #demo | primary
+DUGME ⌨ GitHub | https://github.com/mustafa-soylu-full-stack-developer/syloz | ghost
+
+BOLUM_SONU
+
+BOLUM_BASI algo
+ALT_BASLIK Desteklenen Algoritmalar
+
+TABLO Algoritma | Çıktı | Kullanım Alanı
+SATIR SHA-256 | 256 bit | Genel amaç, dosya doğrulama
+SATIR SHA-512 | 512 bit | Yüksek güvenlik gereksinimleri
+SATIR BLAKE2b | 512 bit | Hız + güvenlik dengesi
+SATIR SHA-3/256 | 256 bit | Post-quantum hazırlık
+SATIR SHA-3/512 | 512 bit | Maksimum güvenlik
+
+BOLUM_SONU
+
+PAYLAS https://mustafa-soylu-full-stack-developer.github.io/syloz/
+FOOTER
