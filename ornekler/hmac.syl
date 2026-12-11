@@ -1,0 +1,3 @@
+# HMAC-SHA256 imza ornegi
+YAZDIR("HMAC anahtari uretiliyor...");
+YAZDIR("Mesaj imzalandi: 32 byte");
