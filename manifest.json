@@ -1,18 +1,17 @@
 {
-  "name": "SylOz",
-  "short_name": "SylOz",
-  "description": "SylOz — SYL Ekosistemi",
+  "name": "Syloz",
+  "short_name": "Syloz",
+  "description": "Syloz — SYL Ekosistemi",
   "start_url": "/syloz/",
   "scope": "/syloz/",
   "display": "standalone",
   "background_color": "#020c14",
-  "theme_color": "#020c14",
-  "lang": "tr",
+  "theme_color": "#0ea5e9",
   "icons": [
     {
-      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%94%8D%3C/text%3E%3C/svg%3E",
+      "src": "logo.png",
       "sizes": "any",
-      "type": "image/svg+xml",
+      "type": "image/png",
       "purpose": "any"
     }
   ]
