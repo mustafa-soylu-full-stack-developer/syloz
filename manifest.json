@@ -1,18 +1,19 @@
 {
-  "name": "Syloz",
-  "short_name": "Syloz",
-  "description": "Syloz — SYL Ekosistemi",
+  "name": "SylOz",
+  "short_name": "SylOz",
+  "description": "SHA-256/512/BLAKE2b kriptografik ozet",
   "start_url": "/syloz/",
   "scope": "/syloz/",
   "display": "standalone",
   "background_color": "#020c14",
   "theme_color": "#0ea5e9",
+  "lang": "tr",
   "icons": [
     {
       "src": "logo.png",
       "sizes": "any",
       "type": "image/png",
-      "purpose": "any"
+      "purpose": "any maskable"
     }
   ]
 }
