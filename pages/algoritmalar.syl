@@ -1,0 +1,12 @@
+# -*- coding: syl -*-
+# algoritmalar.syl — Hash Algoritmaları & Karşılaştırma
+# Versiyon: 2.65 — Mustafa SOYLU
+
+SITE_ADI Hash Algoritmaları & Karşılaştırma
+REPO_URL https://github.com/mustafa-soylu-full-stack-developer/syloz
+
+BASLIK "Hash Algoritmaları & Karşılaştırma"
+METIN "Bu sayfa SYL ekosistemi ile gelistirilmistir."
+METIN "Kaynak: pages/algoritmalar.syl"
+
+FOOTER
